@@ -50,7 +50,7 @@ export default function Hero({ revealed }) {
             <motion.span className="hero-amp gold-text" variants={ampersand}>&amp;</motion.span>
             <motion.span className="hero-name" variants={item}>{couple.bride}</motion.span>
           </h1>
-          <motion.p className="hero-copy" variants={item}>{host.name} &amp; family warmly invite you</motion.p>
+          <motion.p className="hero-copy" variants={item}>{host.name} <br/> &amp; <br/> family warmly invite you</motion.p>
           <motion.div className="hero-dates" variants={item}>
             {events.map((event) => (
               <span key={event.id}><strong>{event.label}</strong>{event.date}</span>
