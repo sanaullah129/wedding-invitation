@@ -6,7 +6,7 @@ export const couple = {
 };
 
 export const host = {
-  name: 'Mohammed Arif Ansari',
+  name: 'Prof. Mohammed Arif',
   family: 'the Ansari family',
 };
 
@@ -37,7 +37,7 @@ export const events = [
     label: 'Reception',
     icon: 'rings',
     eyebrow: 'An evening to remember',
-    title: 'The Reception',
+    title: 'Walima',
     intro: 'Please join us for an evening of blessings, good company and celebration.',
     day: 'Wednesday',
     date: '16 December 2026',
