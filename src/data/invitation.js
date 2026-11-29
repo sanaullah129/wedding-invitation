@@ -24,7 +24,7 @@ export const events = [
     label: 'Nikah',
     icon: 'crescent',
     eyebrow: 'With the blessings of Allah',
-    title: 'The Nikah',
+    title: 'Nikah',
     intro: 'Please join us as Arsalaan and Heena begin their journey together.',
     day: 'Monday',
     date: '14 December 2026',
